@@ -126,45 +126,45 @@
         ]
     },
     "win_canary_x86": {
-        "version": "161.0.8203.0",
-        "size": 652447656,
-        "sha1": "8432cd838b5ebcd05469fbaf9bac811fe2029212",
-        "sha256": "f270d0067d0313a2de14ae36c4ce420d15a8bf39548d00ef138a3b2313ad3218",
+        "version": "161.0.8204.0",
+        "size": 653031848,
+        "sha1": "b3b15f33840bb193098d2e30a422593db8cce6e3",
+        "sha256": "790d2f8b6a3bcc3fe9a4fea4de0dc0876eeff91bbcbf59456afe4415e709cfdb",
         "urls": [
-            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://dl.google.com/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://dl.google.com/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://www.google.com/dl/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://www.google.com/dl/release2/chrome/lxpa7l3jdn4x5wj6hbvrdygju4_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe"
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://dl.google.com/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://dl.google.com/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://www.google.com/dl/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://www.google.com/dl/release2/chrome/adia7ubjnsdvxx3ejlpopqbyvs2q_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe"
         ]
     },
     "win_canary_x64": {
-        "version": "161.0.8203.0",
-        "size": 787648424,
-        "sha1": "002c55ffbc9eecbf9af7470e8afbe650cf1ab033",
-        "sha256": "1aeef28a95e164167525b9115ba462c85ccb278a5a71444562d29dd4391aae67",
+        "version": "161.0.8204.0",
+        "size": 787485096,
+        "sha1": "e3b90352e83d227da594ece3cd35f84d3a8ea485",
+        "sha256": "9691ce2966e9e1df69abd8674780039c6d4715d39739fde1d89dc32528de991a",
         "urls": [
-            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://dl.google.com/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://dl.google.com/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://www.google.com/dl/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://www.google.com/dl/release2/chrome/adwztpq6ttlok2santsjc62ihgpa_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe"
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://dl.google.com/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://dl.google.com/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://www.google.com/dl/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://www.google.com/dl/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe"
         ]
     },
     "win_canary_arm64": {
-        "version": "161.0.8203.0",
-        "size": 730996648,
-        "sha1": "7580bbdc3e8544d75e97dbc44ec1d0fce80d2e78",
-        "sha256": "2f02ff5bb27c37c7203af0832e24d4f4256be94d4037a3fef9292ee91fb864d4",
+        "version": "161.0.8204.0",
+        "size": 731002792,
+        "sha1": "b89c854f6a2e82f8cf4074197806be882a42d684",
+        "sha256": "46a03fd8ce5013328feb906195bd6d3d6fe1220af72932a6d1c1f60dcabf1d49",
         "urls": [
-            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://dl.google.com/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://dl.google.com/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "http://www.google.com/dl/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe",
-            "https://www.google.com/dl/release2/chrome/acvcagtllwalnhagrjwyerphvcea_161.0.8203.0/161.0.8203.0_chrome_installer_uncompressed.exe"
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://dl.google.com/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://dl.google.com/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "http://www.google.com/dl/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe",
+            "https://www.google.com/dl/release2/chrome/l6suulxt4aexbfb752n4j4hu44_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe"
         ]
     }
 }
