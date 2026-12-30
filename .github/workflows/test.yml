@@ -1,0 +1,27 @@
+name: Test
+
+on:
+  push:
+    branches-ignore: main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # A branch of this repository is tested on push already.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          check-latest: true
+
+      - run: go vet ./...
+
+      - run: go test ./...
